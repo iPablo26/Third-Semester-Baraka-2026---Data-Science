@@ -51,13 +51,15 @@ Third-Semester-Baraka-2026---Data-Science/
 ├── Feature and Target.jpeg                                                          # Scikit-Learn tabular data representation: Features Matrix (X) & Target (y)
 ├── First Live Session Introduction to Visualization for ML.ipynb                    # Live Session 1 (Part 1): Univariate & Multivariate EDA
 ├── First Live Session Introduction to Visualization for ML - Continuation.ipynb       # Live Session 1 (Part 2): Correlation, Random Forest & PCA
-├── nooa -1.csv                                                                      # Staged NOAA GSOD meteorological dataset (1,000 daily records × 33 features)
+├── NOAA Temperature Seasonal Trend.png                                              # Exported 2025 NOAA Raw vs. 7-Day & 30-Day Rolling Trend chart
+├── nooa -1.csv                                                                      # NOAA GSOD meteorological dataset sample (1,000 daily records × 33 features)
 ├── README.md                                                                        # Comprehensive portfolio documentation
 ├── requirements.txt                                                                 # Reproducible Python dependencies
 ├── Resource Allocation.png                                                          # Exported Resource Allocation & Title I Audit visual artifact
 ├── Second Live Session - Business Value of Data Visualization for ML.ipynb          # Live Session 2 (Part 1): Phase 1 Resource Allocation & $50M Policy Audit
 ├── Second Live Session - Business Value of Data Visualization for ML Cont.ipynb     # Live Session 2 (Part 2): Business Levers & Collinearity Elimination
-├── Seventh Live Session - Time Series Modeling.ipynb                                # Live Session 7: Time Series Foundations, NOAA Sentinel Cleaning & DatetimeIndex
+├── Seventh Live Session - Time Series Modeling.ipynb                                # Live Session 7 (Part 1): Time Series Foundations, Sentinel Audit & DatetimeIndex
+├── Seventh Live Session - Time Series Modeling Cont.ipynb                           # Live Session 7 (Part 2): Grid Interpolation, Rolling Trends, Lags & Ridge vs. Naive
 ├── Third Session - Introduction to ML.ipynb                                         # Live Session 3 (Part 1): ML Evolution, Taxonomy, Estimator API & Setup
 ├── Third Session Introductionn to ML Cont.ipynb                                     # Live Session 3 (Part 2): Imputation, OHE, Linear Regression & Random Forest
 ├── us_education_system_data_dictionary.md                                           # 35-variable metadata schema & documentation
@@ -76,14 +78,18 @@ Third-Semester-Baraka-2026---Data-Science/
 | **Live Session 02 (Part 2)** | **Business Lever Discovery, Collinearity Audit & Policy Stratification** | 4D Business Lever Bubble Charts by Governance ([`Business Lever Analysis.png`](./Business%20Lever%20Analysis.png)) and Title I Tier ([`Business Lever Analysis - Title Staus.png`](./Business%20Lever%20Analysis%20-%20Title%20Staus.png)), & Primary Performance Driver Matrix ([`corr_matrix_features.png`](./corr_matrix_features.png)) ([`Second Live Session - Business Value of Data Visualization for ML Cont.ipynb`](Second%20Live%20Session%20-%20Business%20Value%20of%20Data%20Visualization%20for%20ML%20Cont.ipynb)) | ✅ Completed |
 | **Live Session 03 (Part 1)** | **Introduction to Machine Learning & The Scikit-Learn Estimator API** | Paradigm shift from Symbolic AI to ML ([`Evolution of ML.jpeg`](./Evolution%20of%20ML.jpeg)), ML Taxonomy ([`Categories of ML Models.jpeg`](./Categories%20of%20ML%20Models.jpeg)), $X$/$y$ Representation ([`Feature and Target.jpeg`](./Feature%20and%20Target.jpeg)), & Pipeline Target Hygiene ([`Third Session - Introduction to ML.ipynb`](Third%20Session%20-%20Introduction%20to%20ML.ipynb)) | ✅ Completed |
 | **Live Session 03 (Part 2)** | **Tabular Preprocessing, Linear Regression & Random Forest Walkthroughs** | Median Imputation (`SimpleImputer`), Dummy-Trap-Free Encoding (`OneHotEncoder(drop='first')`), `(5000, 10)` Matrix Assembly, Continuous `LinearRegression` (`MSE = 172.10`, `R² = 0.36`), & Ex-Ante `RandomForestClassifier` (`~70.0%` Accuracy) ([`Third Session Introductionn to ML Cont.ipynb`](Third%20Session%20Introductionn%20to%20ML%20Cont.ipynb)) | ✅ Completed |
-| **Live Session 07** | **Time Series Modeling Foundations & NOAA Meteorological Pipeline** | Chronological Dependence vs. i.i.d. ML, Additive Decomposition ($\text{Trend} + \text{Seasonality} + \text{Noise}$), Pandas `DatetimeIndex` Toolkit, NOAA Sentinel Cleaning (`9999.9` $\rightarrow$ `NaN`), & Daily Station Aggregation (`239` days: `2025-01-01` – `2025-08-28`) ([`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb), [`nooa -1.csv`](nooa%20-1.csv)) | ✅ Completed |
-| **Upcoming Modules** | **Forecasting, Regularization & Model Evaluation** | Time Series Resampling/Rolling/Forecasting (ARIMA/Lag ML), Regularized Regression, ROC-AUC/PR & Cost Curves | ⏳ Scheduled |
+| **Live Session 07 (Part 1)** | **Time Series Modeling Foundations & NOAA Meteorological Pipeline** | Chronological Dependence vs. i.i.d. ML, Additive Decomposition ($\text{Trend} + \text{Seasonality} + \text{Noise}$), Pandas `DatetimeIndex` Toolkit, NOAA Sentinel Cleaning (`9999.9` $\rightarrow$ `NaN`), & Daily Station Aggregation (`239` days) ([`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb), [`nooa -1.csv`](nooa%20-1.csv)) | ✅ Completed |
+| **Live Session 07 (Part 2)** | **Frequency Regularization, Lag/Rolling Engineering & Chronological Forecasting** | `240`-Day Calendar Grid & Time Interpolation (`1` missing day repaired), 7-Day & 30-Day Rolling Trend Visual ([`NOAA Temperature Seasonal Trend.png`](./NOAA%20Temperature%20Seasonal%20Trend.png)), Leakage-Safe Lags (`shift(1).rolling(7)`), & Chronological Holdout Benchmark (`Ridge` `7.52°F` vs. Naive `6.87°F` RMSE) ([`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb)) | ✅ Completed |
+| **Upcoming Modules** | **Cyclical Seasonality Encoding, ARIMA & Advanced Model Evaluation** | Fourier/Sinusoidal Seasonality, `StandardScaler` Pipelines, Classical ARIMA/SARIMA, ROC-AUC/PR & Cost Curves | ⏳ Scheduled |
 
 ---
 
-## 🔬 Activity Spotlight: Live Session 07 — Time Series Modeling Foundations & Meteorological Data Pipeline
+## 🔬 Activity Spotlight: Live Session 07 — Time Series Modeling, Rolling De-Noising & Chronological Forecasting
 
-*Notebook:* [`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb)  
+*Notebooks:*  
+- **Part 1:** [`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb) *(Chronological Dependence, Additive Decomposition, Sentinel Sanitization & `DatetimeIndex` Aggregation)*  
+- **Part 2 (Continuation):** [`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb) *(Uniform `240`-Day Frequency Grid, Time Interpolation, Rolling Trends, Leakage-Safe Lags & `Ridge` vs. Naive Holdout Audit)*  
+*Visual Artifact:* [`NOAA Temperature Seasonal Trend.png`](./NOAA%20Temperature%20Seasonal%20Trend.png)  
 *Dataset Schema:* NOAA Global Summary of the Day (`5,000` station records × `33` features in Colab session; reproducible `1,000`-record local repo sample in [`nooa -1.csv`](nooa%20-1.csv))
 
 ### 1. Why Time Series Breaks Standard i.i.d. Machine Learning Assumptions
@@ -114,14 +120,41 @@ $$\text{Observed Time Series} = \text{Trend} + \text{Seasonality} + \text{Noise}
 | `resample()` vs. `asfreq()` | Downsamples/upsamples irregular logs into regular calendar buckets (`D`, `W`, `M`) or surfaces missing calendar days explicitly. |
 | `shift()` & `rolling()` | Engineers autoregressive lag features (`t - 1`, `t - 7`) and moving-window statistics (e.g., 7-day moving averages) strictly from past values. |
 
-### 3. Hands-On NOAA Meteorological Pipeline & Data-Quality Diagnostics
-Applying the toolkit to **`5,000` NOAA GSOD station observations** (`33` columns), the notebook builds a clean daily chronological frame (`daily_weather`):
+### 3. Hands-On NOAA Pipeline: Uniform Frequency Grid, Time Interpolation & Trend De-Noising
+Applying the toolkit across **`5,000` NOAA GSOD station observations** (`33` columns):
 
 1. **Sentinel Sanitization (`9999.9` $\rightarrow$ `NaN`):** Replaced NOAA `9999.9` missing-value flags across `['dewp', 'slp', 'stp', 'visib', 'wdsp', 'mxpsd', 'gust', 'prcp', 'sndp']`, uncovering **`235` missing dew-point (`dewp`)** readings (`4,765` valid) and **`1,550` missing sea-level pressure (`slp`)** readings (`3,450` valid).
-2. **Chronological Indexing & Cross-Station Aggregation:** Converted `date` via `pd.to_datetime()` and aggregated station-level readings into `daily_weather = weather_data.groupby('date')[['temp', 'dewp', 'wdsp']].mean()`, yielding **`239` daily observations** spanning **`2025-01-01` to `2025-08-28`**.
-3. **Diagnostic Findings Flagged for Forecasting Continuation:**
-   - **Multi-Code Sentinel Hierarchy (`999.9` & `99.99`):** Inspecting `daily_weather` reveals residual `999.9` missingness codes in `wdsp` (e.g., `wdsp = 999.90` on `2025-08-28`, pulling `2025-01-03` daily wind mean up to `162.64` knots) as well as `visib`, `gust`, and `sndp` (plus `99.99` in `prcp`). Sanitizing all three NOAA sentinel tiers (`9999.9`, `999.9`, `99.99`) is a mandatory prerequisite before lag/rolling feature engineering.
-   - **Calendar Continuity Gap (`239` Recorded Days in a `240`-Day Span):** `2025-08-25` is absent between `2025-08-24` and `2025-08-26`, demonstrating why explicit calendar regularization (`asfreq('D')` + forward/interpolated imputation) is essential before applying fixed-step `.shift(1)` or `.rolling(7)` transformations.
+2. **Uniform Calendar Regularization & Time Interpolation (Part 2):** Aggregating station readings yielded `239` recorded dates across the `240`-day window (`2025-01-01` to `2025-08-28`). Reindexing onto `pd.date_range(start, end, freq='D')` (`length=240`) explicitly detected **`1` missing calendar day (`2025-08-25`)**, cleanly repaired via `daily_weather['temp'].interpolate(method='time')`.
+3. **Visualizing Raw Volatility vs. 7-Day & 30-Day Rolling Trends:**
+
+![NOAA Temperature Observations (2025): Raw vs. Smoothed Seasonal Trend](./NOAA%20Temperature%20Seasonal%20Trend.png)
+
+- **Raw Daily Series (`steelblue`):** High daily variance (`~32°F` in late January to `~79°F` in late May/June) driven by synoptic weather swings and rotating multi-station sampling.
+- **7-Day Rolling Average (`darkorange`):** Filters daily jitter to highlight weekly meteorological regimes (`~44°F` winter trough rising to a `~74°F` mid-July peak).
+- **30-Day Rolling Average (`forestgreen`):** Isolates the smooth non-linear seasonal arc—climbing from **`~47°F` (early Feb)** to **`~71°F` (late July)** before bending downward toward **`~67°F` (late Aug)**.
+
+---
+
+### 4. Leakage-Safe Temporal Features & Chronological Holdout vs. Naive Baseline
+Enforcing the **Golden Rules of Time Series Validation** (strict chronological split at **`2025-07-01`**—zero random shuffling), five leakage-free predictors were engineered (`model_df`, dropping the 7-day warm-up rows so training begins `2025-01-08`):
+
+| Feature | Transformation | Purpose & Anti-Leakage Discipline |
+| :--- | :--- | :--- |
+| `temp_lag_1`, `temp_lag_2`, `temp_lag_7` | `.shift(1)`, `.shift(2)`, `.shift(7)` | Autoregressive short-term persistence and weekly-cycle memory |
+| `temp_roll_7` | `.shift(1).rolling(7).mean()` | 7-day trailing average **strictly shifted by 1 day** so target $y_t$ never leaks into the rolling window |
+| `day_of_year` | `index.dayofyear` | Calendar progression (`8–181` in Jan–Jun training; `182–240` in Jul–Aug holdout) |
+
+#### 📊 Out-of-Time Holdout Evaluation (`2025-07-01` – `2025-08-28`)
+| Forecasting Model | Holdout RMSE | Holdout MAE | Error Reduction vs. Naive |
+| :--- | :---: | :---: | :---: |
+| **Naive Persistence Baseline** *(Predict Yesterday's Temp: `temp_lag_1`)* | **`6.87°F`** | **`5.12°F`** | Baseline (`0.0%`) |
+| **Regularized Linear Forecaster** *(`Ridge(alpha=1.0)` on 5 Temporal Features)* | **`7.52°F`** | **`5.30°F`** | **`-9.5%`** *(underperforms naive)* |
+
+#### 🔎 Root-Cause Diagnostic: Why Naive Persistence Beat `Ridge` by `9.5%`
+Benchmarking against a naive persistence model immediately caught an out-of-time regime-shift failure that raw error metrics alone would hide:
+1. **Linear Extrapolation Past a Seasonal Peak:** During the Jan–Jun training window (`day_of_year` `8` $\rightarrow$ `181`), temperatures climb monotonically. Because `Ridge` ingests `day_of_year` as raw integers (`182–240` in holdout), it extrapolated warming upward right as July–August temperatures plateaued (`~71°F`) and declined (`~57°F` by Aug 28). **Remediation:** Encode seasonality cyclically via Fourier terms ($\sin(2\pi \cdot \text{doy}/365)$, $\cos(2\pi \cdot \text{doy}/365)$) rather than raw linear `day_of_year`.
+2. **Feature Scale Imbalance Under L2 Penalty:** `day_of_year` (`8–240`) operates on a larger scale than daily temperature residuals; wrapping `StandardScaler()` + `Ridge()` in a Scikit-Learn `Pipeline` prevents distorted regularization shrinkage.
+3. **Residual NOAA Sentinels & Station Sampling Noise:** Secondary NOAA codes (`999.9` in `wdsp`, `visib`, `gust`, `sndp`; `99.99` in `prcp`) and rotating daily subsets of global stations inject high daily volatility—making station-level grouping and full multi-tier sentinel sanitization essential next steps before deploying production forecasters.
 
 ---
 
@@ -449,8 +482,8 @@ Utilized in **Live Session 07 (Time Series Modeling)** for chronological `Dateti
 
 - **Core Language:** Python 3.10+
 - **Environment:** Jupyter Notebook / Google Colab / VS Code
-- **Data Manipulation & Time Series:** `pandas` (`DatetimeIndex`, `to_datetime`, `resample`, `asfreq`, `shift`, `rolling`), `numpy` (`datetime64`), `scipy`
-- **Machine Learning & Dimensionality Reduction:** `scikit-learn` (`LinearRegression`, `RandomForestClassifier`, `PCA`, `StandardScaler`, `OneHotEncoder`, `SimpleImputer`, `train_test_split`, `mean_squared_error`, `r2_score`, `accuracy_score`, `classification_report`, `confusion_matrix`)
+- **Data Manipulation & Time Series:** `pandas` (`DatetimeIndex`, `to_datetime`, `date_range`, `reindex`, `interpolate`, `resample`, `asfreq`, `shift`, `rolling`), `numpy` (`datetime64`), `scipy`
+- **Machine Learning & Dimensionality Reduction:** `scikit-learn` (`LinearRegression`, `Ridge`, `RandomForestClassifier`, `PCA`, `StandardScaler`, `OneHotEncoder`, `SimpleImputer`, `train_test_split`, `mean_squared_error`, `mean_absolute_error`, `r2_score`, `accuracy_score`, `classification_report`, `confusion_matrix`)
 - **Statistical Visualization:** `matplotlib`, `seaborn`
 - **Version Control:** Git & GitHub
 
@@ -493,7 +526,8 @@ Open any of the interactive notebooks to explore the workflows:
 - [`Second Live Session - Business Value of Data Visualization for ML Cont.ipynb`](Second%20Live%20Session%20-%20Business%20Value%20of%20Data%20Visualization%20for%20ML%20Cont.ipynb) — *Live Session 2 (Part 2): Business Lever Discovery (4D Scatterplots) & Eliminating Redundant Features (Collinearity Matrix)*
 - [`Third Session - Introduction to ML.ipynb`](Third%20Session%20-%20Introduction%20to%20ML.ipynb) — *Live Session 3 (Part 1): Evolution of ML, Model Taxonomy, 5-Step Scikit-Learn Estimator API & Pipeline Setup*
 - [`Third Session Introductionn to ML Cont.ipynb`](Third%20Session%20Introductionn%20to%20ML%20Cont.ipynb) — *Live Session 3 (Part 2): Median Imputation, One-Hot Encoding, Supervised Linear Regression & Random Forest Classification*
-- [`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb) — *Live Session 7: Time Series Foundations, Additive Decomposition, NOAA Sentinel Cleaning & `DatetimeIndex` Aggregation*
+- [`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb) — *Live Session 7 (Part 1): Time Series Foundations, Additive Decomposition, NOAA Sentinel Cleaning & `DatetimeIndex` Aggregation*
+- [`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb) — *Live Session 7 (Part 2): Uniform Frequency Grid, Time Interpolation, Rolling Trends, Leakage-Safe Lags & `Ridge` vs. Naive Holdout Forecasting*
 
 ---
 
