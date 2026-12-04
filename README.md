@@ -62,6 +62,8 @@ Third-Semester-Baraka-2026---Data-Science/
 ├── Second Live Session - Business Value of Data Visualization for ML Cont.ipynb     # Live Session 2 (Part 2): Business Levers & Collinearity Elimination
 ├── Seventh Live Session - Time Series Modeling.ipynb                                # Live Session 7 (Part 1): Time Series Foundations, Sentinel Audit & DatetimeIndex
 ├── Seventh Live Session - Time Series Modeling Cont.ipynb                           # Live Session 7 (Part 2): Grid Interpolation, Rolling Trends, Ridge vs. Naive & Residual Plot
+├── submissions/                                                                     # Approved Baraka 2026 student PR submissions (isolated per contributor)
+│   └── eberechi-donalds/                                                            # Approved PR #2: Live Sessions 1 & 2 ML Visualization & Business Value Portfolio
 ├── Third Session - Introduction to ML.ipynb                                         # Live Session 3 (Part 1): ML Evolution, Taxonomy, Estimator API & Setup
 ├── Third Session Introductionn to ML Cont.ipynb                                     # Live Session 3 (Part 2): Imputation, OHE, Linear Regression & Random Forest
 ├── us_education_system_data_dictionary.md                                           # 35-variable metadata schema & documentation
@@ -573,6 +575,11 @@ Baraka 2026 Cohort students submitting session notebooks or practical extensions
 - **Isolate All Files Under `submissions/<first-last>/`:** Keep your notebooks (`snake_case.ipynb`), `README.md`, and `images/` folder inside your own subdirectory—never add files to the repository root or modify shared root files (`requirements.txt`, `README.md`, or canonical datasets).
 - **Use Portable Relative Paths & Clean Execution:** Reference root datasets via `../../us_education_system_dataset.csv` (never `C:\Users\...` or `/Users/...`) and run **Restart Kernel & Run All Cells** before committing.
 - **Complete the Automated PR Checklist:** Every new Pull Request automatically loads [`.github/pull_request_template.md`](.github/pull_request_template.md)—verify all items on GitHub's *Files changed* tab before requesting review.
+
+### 🏆 Approved Cohort Submissions
+| Student | GitHub | Submission Folder | Scope & Highlights |
+| :--- | :---: | :--- | :--- |
+| **Eberechi Bessie Donalds** | [@eberry001](https://github.com/eberry001) | [`submissions/eberechi-donalds/`](submissions/eberechi-donalds/README.md) | Live Sessions 1 & 2 (`session_1_introduction_to_visualization.ipynb`, `session_2_business_value_of_visualization.ipynb`, 9 exported figures, causal discipline & 75th-percentile "Beat-the-Odds" benchmark) — *Approved PR #2* |
 
 ---
 
