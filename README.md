@@ -1,5 +1,5 @@
 # 🎓 AltSchool Africa: Data Science Portfolio — Third Semester
-### 🚀 Baraka 2026 Cohort | Machine Learning Workflows, Visual Diagnostics, Business Value & Time Series Modeling
+### 🚀 Baraka 2026 Cohort | Machine Learning Workflows, Visual Diagnostics, Business Value, Time Series & Unsupervised Learning
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter&logoColor=white)](https://jupyter.org/)
@@ -47,10 +47,12 @@ Third-Semester-Baraka-2026---Data-Science/
 ├── CONTRIBUTING.md                                                                  # Student submission rules, Git CLI workflow & ML PR checklist
 ├── corr_matrix.png                                                                  # Exported 9-feature Correlation Matrix (Session 1: Attendance)
 ├── corr_matrix_features.png                                                         # Exported 9-feature Correlation Matrix (Session 2: Broadband & Drivers)
+├── Eight Live Session - Unsupervised Machine Learning.ipynb                         # Live Session 8 (Part 1): Unsupervised ML Toolkit & NOAA Climate Regime Framing
 ├── Evolution of ML.jpeg                                                             # Historical progression: Symbolic AI -> Statistical ML -> Python Ecosystem
 ├── Feature and Target.jpeg                                                          # Scikit-Learn tabular data representation: Features Matrix (X) & Target (y)
 ├── First Live Session Introduction to Visualization for ML.ipynb                    # Live Session 1 (Part 1): Univariate & Multivariate EDA
 ├── First Live Session Introduction to Visualization for ML - Continuation.ipynb       # Live Session 1 (Part 2): Correlation, Random Forest & PCA
+├── NOAA Temperature Forecast vs Actuals.png                                         # Exported Holdout Forecast vs. Actuals & Residual Error chart (Jul–Aug 2025)
 ├── NOAA Temperature Seasonal Trend.png                                              # Exported 2025 NOAA Raw vs. 7-Day & 30-Day Rolling Trend chart
 ├── nooa -1.csv                                                                      # NOAA GSOD meteorological dataset sample (1,000 daily records × 33 features)
 ├── README.md                                                                        # Comprehensive portfolio documentation
@@ -59,7 +61,7 @@ Third-Semester-Baraka-2026---Data-Science/
 ├── Second Live Session - Business Value of Data Visualization for ML.ipynb          # Live Session 2 (Part 1): Phase 1 Resource Allocation & $50M Policy Audit
 ├── Second Live Session - Business Value of Data Visualization for ML Cont.ipynb     # Live Session 2 (Part 2): Business Levers & Collinearity Elimination
 ├── Seventh Live Session - Time Series Modeling.ipynb                                # Live Session 7 (Part 1): Time Series Foundations, Sentinel Audit & DatetimeIndex
-├── Seventh Live Session - Time Series Modeling Cont.ipynb                           # Live Session 7 (Part 2): Grid Interpolation, Rolling Trends, Lags & Ridge vs. Naive
+├── Seventh Live Session - Time Series Modeling Cont.ipynb                           # Live Session 7 (Part 2): Grid Interpolation, Rolling Trends, Ridge vs. Naive & Residual Plot
 ├── Third Session - Introduction to ML.ipynb                                         # Live Session 3 (Part 1): ML Evolution, Taxonomy, Estimator API & Setup
 ├── Third Session Introductionn to ML Cont.ipynb                                     # Live Session 3 (Part 2): Imputation, OHE, Linear Regression & Random Forest
 ├── us_education_system_data_dictionary.md                                           # 35-variable metadata schema & documentation
@@ -79,8 +81,38 @@ Third-Semester-Baraka-2026---Data-Science/
 | **Live Session 03 (Part 1)** | **Introduction to Machine Learning & The Scikit-Learn Estimator API** | Paradigm shift from Symbolic AI to ML ([`Evolution of ML.jpeg`](./Evolution%20of%20ML.jpeg)), ML Taxonomy ([`Categories of ML Models.jpeg`](./Categories%20of%20ML%20Models.jpeg)), $X$/$y$ Representation ([`Feature and Target.jpeg`](./Feature%20and%20Target.jpeg)), & Pipeline Target Hygiene ([`Third Session - Introduction to ML.ipynb`](Third%20Session%20-%20Introduction%20to%20ML.ipynb)) | ✅ Completed |
 | **Live Session 03 (Part 2)** | **Tabular Preprocessing, Linear Regression & Random Forest Walkthroughs** | Median Imputation (`SimpleImputer`), Dummy-Trap-Free Encoding (`OneHotEncoder(drop='first')`), `(5000, 10)` Matrix Assembly, Continuous `LinearRegression` (`MSE = 172.10`, `R² = 0.36`), & Ex-Ante `RandomForestClassifier` (`~70.0%` Accuracy) ([`Third Session Introductionn to ML Cont.ipynb`](Third%20Session%20Introductionn%20to%20ML%20Cont.ipynb)) | ✅ Completed |
 | **Live Session 07 (Part 1)** | **Time Series Modeling Foundations & NOAA Meteorological Pipeline** | Chronological Dependence vs. i.i.d. ML, Additive Decomposition ($\text{Trend} + \text{Seasonality} + \text{Noise}$), Pandas `DatetimeIndex` Toolkit, NOAA Sentinel Cleaning (`9999.9` $\rightarrow$ `NaN`), & Daily Station Aggregation (`239` days) ([`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb), [`nooa -1.csv`](nooa%20-1.csv)) | ✅ Completed |
-| **Live Session 07 (Part 2)** | **Frequency Regularization, Lag/Rolling Engineering & Chronological Forecasting** | `240`-Day Calendar Grid & Time Interpolation (`1` missing day repaired), 7-Day & 30-Day Rolling Trend Visual ([`NOAA Temperature Seasonal Trend.png`](./NOAA%20Temperature%20Seasonal%20Trend.png)), Leakage-Safe Lags (`shift(1).rolling(7)`), & Chronological Holdout Benchmark (`Ridge` `7.52°F` vs. Naive `6.87°F` RMSE) ([`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb)) | ✅ Completed |
-| **Upcoming Modules** | **Cyclical Seasonality Encoding, ARIMA & Advanced Model Evaluation** | Fourier/Sinusoidal Seasonality, `StandardScaler` Pipelines, Classical ARIMA/SARIMA, ROC-AUC/PR & Cost Curves | ⏳ Scheduled |
+| **Live Session 07 (Part 2)** | **Frequency Regularization, Lag/Rolling Engineering & Chronological Forecasting** | `240`-Day Calendar Grid & Time Interpolation (`1` missing day repaired), Rolling Trend Visual ([`NOAA Temperature Seasonal Trend.png`](./NOAA%20Temperature%20Seasonal%20Trend.png)), Leakage-Safe Lags (`shift(1).rolling(7)`), & Holdout Forecast vs. Actuals Residual Audit ([`NOAA Temperature Forecast vs Actuals.png`](./NOAA%20Temperature%20Forecast%20vs%20Actuals.png), [`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb)) | ✅ Completed |
+| **Live Session 08 (Part 1)** | **Unsupervised Machine Learning: Foundations & NOAA Climate Regime Framing** | Supervised vs. Unsupervised Paradigm Shift, 3-Pillar Unsupervised Toolkit (`K-Means`/`DBSCAN` Clustering, `PCA` Dimensionality Reduction, Anomaly Detection), & NOAA Atmospheric Regime / Weather Anomaly Problem Setup ([`Eight Live Session - Unsupervised Machine Learning.ipynb`](Eight%20Live%20Session%20-%20Unsupervised%20Machine%20Learning.ipynb)) | ✅ Completed |
+| **Upcoming Modules** | **Unsupervised ML Hands-On (Part 2), Cyclical Seasonality & Model Evaluation** | `K-Means`/`DBSCAN`/Anomaly Detection on NOAA Weather Data, Fourier Seasonality, ARIMA/SARIMA & ROC-AUC/PR Cost Curves | ⏳ Scheduled |
+
+---
+
+## 🔬 Activity Spotlight: Live Session 08 — Unsupervised Machine Learning (Foundations & NOAA Climate Regimes)
+
+*Notebook:* [`Eight Live Session - Unsupervised Machine Learning.ipynb`](Eight%20Live%20Session%20-%20Unsupervised%20Machine%20Learning.ipynb) *(Part 1: Conceptual Architecture & Business Problem Framing)*
+
+### 1. Paradigm Shift: Learning From Unlabeled Real-World Data
+In supervised machine learning, every training observation requires a human-provided target label $y$. In enterprise practice, the overwhelming majority of operational telemetry, transaction logs, and environmental sensor streams are **completely unlabeled**—making unsupervised learning essential for discovering latent structure directly from the feature matrix $X$:
+
+```mermaid
+flowchart LR
+    Sup["Supervised ML: Features (X) + Labels (y)"] --> Pred["Predict Known Target (Regression / Classification)"]
+    Unsup["Unsupervised ML: Features (X) Only"] --> Clust["Clustering (K-Means, DBSCAN)"]
+    Unsup --> Red["Dimensionality Reduction (PCA)"]
+    Unsup --> Anom["Anomaly Detection (Outliers & Shifts)"]
+```
+
+### 2. The Core 3-Pillar Unsupervised Toolkit
+| Unsupervised Pillar | Core Objective | Key Algorithms | High-Impact Enterprise Applications |
+| :--- | :--- | :--- | :--- |
+| **1. Clustering** | Group similar observations into natural segments without prior categories | `K-Means`, `DBSCAN` | Customer segmentation, market grouping, exploratory profiling & climate regime discovery |
+| **2. Dimensionality Reduction** | Compress multi-variable spaces, remove collinear noise & visualize latent axes | `PCA` *(Principal Component Analysis)* | Compressing high-dimensional telemetry into interpretable 2D/3D scatter projections |
+| **3. Anomaly Detection** | Model baseline normal patterns to flag outliers, sensor faults & sudden regime shifts | Density / Isolation / Distance Methods | Data cleaning, fraud detection, equipment failure alerts & extreme weather detection |
+
+### 3. Real-World Business Case: NOAA Atmospheric Regimes & Weather Anomalies
+Extending our NOAA GSOD meteorological dataset (`nooa -1.csv` / `noaa - 5000.csv`) into unlabeled pattern discovery, Live Session 08 frames two operational objectives over five core atmospheric variables (**Daily Temperature**, **Dew Point**, **Station/Sea-Level Pressure**, **Wind Speed**, and **Max/Min Temperatures**):
+- **Natural Weather & Climate Regimes:** Discovering distinct atmospheric clusters across stations without predefined climate zone labels.
+- **Atmospheric Anomaly Detection:** Surfacing extreme meteorological events and corrupted sensor readings (setting up **Step 1: Data Ingestion & Sentinel Handling** in the hands-on continuation).
 
 ---
 
@@ -88,8 +120,8 @@ Third-Semester-Baraka-2026---Data-Science/
 
 *Notebooks:*  
 - **Part 1:** [`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb) *(Chronological Dependence, Additive Decomposition, Sentinel Sanitization & `DatetimeIndex` Aggregation)*  
-- **Part 2 (Continuation):** [`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb) *(Uniform `240`-Day Frequency Grid, Time Interpolation, Rolling Trends, Leakage-Safe Lags & `Ridge` vs. Naive Holdout Audit)*  
-*Visual Artifact:* [`NOAA Temperature Seasonal Trend.png`](./NOAA%20Temperature%20Seasonal%20Trend.png)  
+- **Part 2 (Continuation):** [`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb) *(Uniform `240`-Day Frequency Grid, Time Interpolation, Rolling Trends, Leakage-Safe Lags & `Ridge` vs. Naive Residual Diagnostics)*  
+*Visual Artifacts:* [`NOAA Temperature Seasonal Trend.png`](./NOAA%20Temperature%20Seasonal%20Trend.png) | [`NOAA Temperature Forecast vs Actuals.png`](./NOAA%20Temperature%20Forecast%20vs%20Actuals.png)  
 *Dataset Schema:* NOAA Global Summary of the Day (`5,000` station records × `33` features in Colab session; reproducible `1,000`-record local repo sample in [`nooa -1.csv`](nooa%20-1.csv))
 
 ### 1. Why Time Series Breaks Standard i.i.d. Machine Learning Assumptions
@@ -150,11 +182,13 @@ Enforcing the **Golden Rules of Time Series Validation** (strict chronological s
 | **Naive Persistence Baseline** *(Predict Yesterday's Temp: `temp_lag_1`)* | **`6.87°F`** | **`5.12°F`** | Baseline (`0.0%`) |
 | **Regularized Linear Forecaster** *(`Ridge(alpha=1.0)` on 5 Temporal Features)* | **`7.52°F`** | **`5.30°F`** | **`-9.5%`** *(underperforms naive)* |
 
+![Out-of-Sample Temperature Forecast vs. Actuals (July - August 2025)](./NOAA%20Temperature%20Forecast%20vs%20Actuals.png)
+
 #### 🔎 Root-Cause Diagnostic: Why Naive Persistence Beat `Ridge` by `9.5%`
-Benchmarking against a naive persistence model immediately caught an out-of-time regime-shift failure that raw error metrics alone would hide:
-1. **Linear Extrapolation Past a Seasonal Peak:** During the Jan–Jun training window (`day_of_year` `8` $\rightarrow$ `181`), temperatures climb monotonically. Because `Ridge` ingests `day_of_year` as raw integers (`182–240` in holdout), it extrapolated warming upward right as July–August temperatures plateaued (`~71°F`) and declined (`~57°F` by Aug 28). **Remediation:** Encode seasonality cyclically via Fourier terms ($\sin(2\pi \cdot \text{doy}/365)$, $\cos(2\pi \cdot \text{doy}/365)$) rather than raw linear `day_of_year`.
+Benchmarking against a naive persistence model—and plotting the salmon-shaded **Residual Prediction Error** band above—immediately exposed an out-of-time regime-shift failure that aggregate scores alone would hide:
+1. **Linear Extrapolation Past a Seasonal Peak:** During the Jan–Jun training window (`day_of_year` `8` $\rightarrow$ `181`), temperatures climb monotonically. Because `Ridge` ingests `day_of_year` as raw integers (`182–240` in holdout), the dashed royal-blue forecast drifts steadily upward from `~70.7°F` (early July) to `~76°F` (late August) right as observed temperatures peak (`~77°F` mid-July) and cool toward `~60°F` in late August. **Remediation:** Encode seasonality cyclically via Fourier terms ($\sin(2\pi \cdot \text{doy}/365)$, $\cos(2\pi \cdot \text{doy}/365)$) rather than raw linear `day_of_year`.
 2. **Feature Scale Imbalance Under L2 Penalty:** `day_of_year` (`8–240`) operates on a larger scale than daily temperature residuals; wrapping `StandardScaler()` + `Ridge()` in a Scikit-Learn `Pipeline` prevents distorted regularization shrinkage.
-3. **Residual NOAA Sentinels & Station Sampling Noise:** Secondary NOAA codes (`999.9` in `wdsp`, `visib`, `gust`, `sndp`; `99.99` in `prcp`) and rotating daily subsets of global stations inject high daily volatility—making station-level grouping and full multi-tier sentinel sanitization essential next steps before deploying production forecasters.
+3. **Residual NOAA Sentinels & Station Sampling Shocks:** Secondary NOAA codes (`999.9` in `wdsp`, `visib`, `gust`, `sndp`; `99.99` in `prcp`) and rotating daily subsets of global stations inject sharp downward spikes (e.g., `~48.5°F` on `2025-07-31`, `~57°F` on `2025-08-11` & `2025-08-18`)—making station-level grouping and full multi-tier sentinel sanitization essential before deploying production forecasters.
 
 ---
 
@@ -527,7 +561,8 @@ Open any of the interactive notebooks to explore the workflows:
 - [`Third Session - Introduction to ML.ipynb`](Third%20Session%20-%20Introduction%20to%20ML.ipynb) — *Live Session 3 (Part 1): Evolution of ML, Model Taxonomy, 5-Step Scikit-Learn Estimator API & Pipeline Setup*
 - [`Third Session Introductionn to ML Cont.ipynb`](Third%20Session%20Introductionn%20to%20ML%20Cont.ipynb) — *Live Session 3 (Part 2): Median Imputation, One-Hot Encoding, Supervised Linear Regression & Random Forest Classification*
 - [`Seventh Live Session - Time Series Modeling.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling.ipynb) — *Live Session 7 (Part 1): Time Series Foundations, Additive Decomposition, NOAA Sentinel Cleaning & `DatetimeIndex` Aggregation*
-- [`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb) — *Live Session 7 (Part 2): Uniform Frequency Grid, Time Interpolation, Rolling Trends, Leakage-Safe Lags & `Ridge` vs. Naive Holdout Forecasting*
+- [`Seventh Live Session - Time Series Modeling Cont.ipynb`](Seventh%20Live%20Session%20-%20Time%20Series%20Modeling%20Cont.ipynb) — *Live Session 7 (Part 2): Uniform Frequency Grid, Time Interpolation, Rolling Trends, Leakage-Safe Lags & `Ridge` vs. Naive Residual Diagnostics*
+- [`Eight Live Session - Unsupervised Machine Learning.ipynb`](Eight%20Live%20Session%20-%20Unsupervised%20Machine%20Learning.ipynb) — *Live Session 8 (Part 1): Unsupervised Learning Paradigm, 3-Pillar Toolkit (`K-Means`, `DBSCAN`, `PCA`, Anomaly Detection) & NOAA Atmospheric Regime Framing*
 
 ---
 
